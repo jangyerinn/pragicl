@@ -1,0 +1,25 @@
+# 데이터
+label_filtered.json
+Image/
+*.json.bak
+
+# 실행 결과
+results/
+cache/
+logs/
+*.log
+nohup.out
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 기타
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

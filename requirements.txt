@@ -1,0 +1,9 @@
+# torch는 CUDA 버전에 맞는 빌드를 먼저 설치하세요 (https://pytorch.org)
+torch>=2.4
+transformers>=5.0        # Qwen3-VL, Gemma 4 지원
+accelerate>=1.0
+huggingface_hub
+numpy
+scipy                    # McNemar 검정
+pillow
+matplotlib               # 선택: 유사도 히트맵
